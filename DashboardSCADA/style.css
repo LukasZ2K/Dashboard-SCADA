@@ -1,0 +1,110 @@
+body {
+    background-color: #1b1f24;
+    font-family: 'Courier New', monospace;
+    color: white;
+
+    display: flex;
+    justify-content: center;
+
+    margin-top: 40px;
+}
+
+.painel {
+    background-color: #2b3138;
+
+    width: 500px;
+
+    padding: 30px;
+
+    border-radius: 10px;
+
+    box-shadow: 0px 0px 10px black;
+}
+
+h1 {
+    text-align: center;
+    color: #4da6ff;
+}
+
+h2,
+h3 {
+    color: #4da6ff;
+}
+
+input,
+select,
+button {
+
+    width: 100%;
+
+    padding: 10px;
+
+    margin-top: 10px;
+
+    border-radius: 5px;
+
+    border: none;
+
+    font-size: 15px;
+}
+
+button {
+    background-color: #004080;
+    color: white;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #0066cc;
+}
+
+.botao-centralizado {
+    display: flex;
+    justify-content: center;
+
+    margin-top: 10px;
+}
+
+.botao-centralizado button {
+    width: 200px;
+}
+
+.status,
+.sensor {
+
+    margin-top: 20px;
+
+    padding: 15px;
+
+    background-color: #3a4048;
+
+    border-radius: 5px;
+}
+
+.oculto {
+    display: none;
+}
+
+.erro {
+    color: red;
+    font-weight: bold;
+}
+
+.normal {
+    color: limegreen;
+    font-weight: bold;
+}
+
+.alerta {
+    color: orange;
+    font-weight: bold;
+}
+
+.perigo {
+    color: red;
+    font-weight: bold;
+    font-size: 20px;
+}
